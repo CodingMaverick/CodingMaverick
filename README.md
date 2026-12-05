@@ -70,7 +70,9 @@ Indie iOS studio in Madrid since 2013
 <a href="https://starfall43.vercel.app"><strong>Starfall '43</strong></a>&nbsp;·&nbsp;
 <a href="https://swallow-hard.vercel.app"><strong>Swallow Hard</strong></a>&nbsp;·&nbsp;
 <a href="https://boxcar-brawl.vercel.app"><strong>Boxcar Brawl</strong></a>&nbsp;·&nbsp;
-<a href="https://night-elevator.vercel.app"><strong>Floor It! Night Elevator</strong></a>
+<a href="https://night-elevator.vercel.app"><strong>Floor It! Night Elevator</strong></a>&nbsp;·&nbsp;
+<a href="https://jukebox-game.vercel.app"><strong>Juke Box!</strong></a>&nbsp;·&nbsp;
+<a href="https://plow-ahead.vercel.app"><strong>Plow Ahead!</strong></a>
 </p>
 
 ### Stack
