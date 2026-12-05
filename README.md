@@ -66,14 +66,48 @@ Indie iOS studio in Madrid since 2013
 
 ### Playable prototypes
 
-<p>
-<a href="https://starfall43.vercel.app"><strong>Starfall '43</strong></a>&nbsp;·&nbsp;
-<a href="https://swallow-hard.vercel.app"><strong>Swallow Hard</strong></a>&nbsp;·&nbsp;
-<a href="https://boxcar-brawl.vercel.app"><strong>Boxcar Brawl</strong></a>&nbsp;·&nbsp;
-<a href="https://night-elevator.vercel.app"><strong>Floor It! Night Elevator</strong></a>&nbsp;·&nbsp;
-<a href="https://jukebox-game.vercel.app"><strong>Juke Box!</strong></a>&nbsp;·&nbsp;
-<a href="https://plow-ahead.vercel.app"><strong>Plow Ahead!</strong></a>
-</p>
+<table>
+  <tr>
+    <td align="center" valign="top" width="160">
+      <a href="https://starfall43.vercel.app"><img src="icons/starfall43.png" width="80" height="80" alt="Starfall '43"></a><br>
+      <strong>Starfall '43</strong><br>
+      <sub>pixel-art arcade shooter</sub><br>
+      <sub><a href="https://starfall43.vercel.app">Play</a></sub>
+    </td>
+    <td align="center" valign="top" width="160">
+      <a href="https://swallow-hard.vercel.app"><img src="icons/swallow-hard.png" width="80" height="80" alt="Swallow Hard"></a><br>
+      <strong>Swallow Hard</strong><br>
+      <sub>swallow & spit arcade</sub><br>
+      <sub><a href="https://swallow-hard.vercel.app">Play</a></sub>
+    </td>
+    <td align="center" valign="top" width="160">
+      <a href="https://boxcar-brawl.vercel.app"><img src="icons/boxcar-brawl.png" width="80" height="80" alt="Boxcar Brawl"></a><br>
+      <strong>Boxcar Brawl</strong><br>
+      <sub>armored train defense</sub><br>
+      <sub><a href="https://boxcar-brawl.vercel.app">Play</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="160">
+      <a href="https://night-elevator.vercel.app"><img src="icons/night-elevator.png" width="80" height="80" alt="Floor It! Night Elevator"></a><br>
+      <strong>Floor It! Night Elevator</strong><br>
+      <sub>night elevator action</sub><br>
+      <sub><a href="https://night-elevator.vercel.app">Play</a></sub>
+    </td>
+    <td align="center" valign="top" width="160">
+      <a href="https://jukebox-game.vercel.app"><img src="icons/jukebox.png" width="80" height="80" alt="Juke Box!"></a><br>
+      <strong>Juke Box!</strong><br>
+      <sub>kick-return runner</sub><br>
+      <sub><a href="https://jukebox-game.vercel.app">Play</a></sub>
+    </td>
+    <td align="center" valign="top" width="160">
+      <a href="https://plow-ahead.vercel.app"><img src="icons/plow-ahead.png" width="80" height="80" alt="Plow Ahead!"></a><br>
+      <strong>Plow Ahead!</strong><br>
+      <sub>snowplow arcade</sub><br>
+      <sub><a href="https://plow-ahead.vercel.app">Play</a></sub>
+    </td>
+  </tr>
+</table>
 
 ### Stack
 
