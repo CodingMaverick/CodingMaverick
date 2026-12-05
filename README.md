@@ -56,7 +56,7 @@ Indie iOS studio in Madrid since 2013
     <td align="center" valign="top" width="160">
       <a href="https://playmimo.app"><img src="https://playmimo.app/assets/apple-touch-icon.png" width="80" height="80" alt="Mimo: Forehead Charades"></a><br>
       <strong>Mimo</strong><br>
-      <sub>Forehead Charades</sub><br>
+      <sub>( Coming Soon) Forehead Charades</sub><br>
       <sub><a href="https://playmimo.app">Site</a></sub>
     </td>
   </tr>
